@@ -1207,6 +1207,8 @@ p { margin: 0 0 1em; }
 .legal__part + .legal__part { margin-top: 2.8rem; padding-top: 2.4rem; border-top: 1px solid var(--line); }
 .legal__part p { margin: 0 0 1rem; color: var(--text); }
 .legal__part p:last-child { margin-bottom: 0; }
+.legal__part ul { margin: 0 0 1rem; padding-left: 1.3rem; list-style: disc; color: var(--text); }
+.legal__part li + li { margin-top: .5rem; }
 .legal__part a { color: var(--spark); text-underline-offset: .2em; overflow-wrap: anywhere; }
 .legal__part code { font: 400 .92em/1.4 var(--font-mono); overflow-wrap: anywhere; }
 
