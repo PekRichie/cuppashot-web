@@ -9,6 +9,9 @@
  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
  <meta name="theme-color" content="#120b08">
  <link rel="canonical" href="https://cuppashot.hu/projektek">
+ <link rel="alternate" hreflang="hu" href="https://cuppashot.hu/projektek">
+ <link rel="alternate" hreflang="en" href="https://cuppashot.hu/en/projects">
+ <link rel="alternate" hreflang="x-default" href="https://cuppashot.hu/en/projects">
 
  <meta property="og:type" content="website">
  <meta property="og:site_name" content="CuppaShot">
@@ -20,6 +23,7 @@
  <meta property="og:image:alt" content="CuppaShot – Projektek">
  <meta property="og:url" content="https://cuppashot.hu/projektek">
  <meta property="og:locale" content="hu_HU">
+ <meta property="og:locale:alternate" content="en_US">
 
  <meta name="twitter:card" content="summary_large_image">
  <meta name="twitter:title" content="Projektek a pörkölőből | CuppaShot">
@@ -54,6 +58,7 @@
     <a href="/projektek" class="is-active" aria-current="page">Projektek</a>
     <a href="/folyamat">Folyamat</a>
     <a href="/kapcsolat">Kapcsolat</a>
+    <a href="/en/projects" class="lang-switch" hreflang="en" lang="en" aria-label="Switch to English">EN · English</a>
    </nav>
    <button class="nav__toggle" id="navToggle" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="navLinks">
     <span></span><span></span><span></span>
@@ -71,8 +76,8 @@
      <p class="section__sub">Alkalmazások és játékok, AI-ágensekkel építve. Mindegyiknél én írtam a specifikációt, én osztottam ki a munkát, és méréssel fogadtam el az eredményt.</p>
     </header>
 
-    <!-- Új projekt: a kártyára kerüljön data-projekt="alkalmazas" vagy data-projekt="jatek".
-         Ebből számol az itteni két gomb és a főoldal számlálója is (assets/js/main.js). -->
+    <!-- Új projekt: a kártyára kerüljön data-projekt="alkalmazas" vagy data-projekt="jatek",
+         és kerüljön fel az angol oldalra is (en/projects.html). Ebből számol az itteni két gomb és a főoldal számlálója is (assets/js/main.js). -->
     <nav class="category-nav reveal" aria-label="Projektkategóriák">
      <a href="#alkalmazasok">Alkalmazások <span data-projekt-db="alkalmazas">5</span></a>
      <a href="#jatekok">Játékok <span data-projekt-db="jatek">1</span></a>
@@ -225,6 +230,7 @@
        <ul class="project__notes">
         <li>Hat játékbeli év, 110 küldetés</li>
         <li>Teljesen offline, reklám és követés nélkül</li>
+        <li>Ára megjelenéskor 2990 Ft, minden platformon</li>
        </ul>
        <p class="tags"><span>Android</span><span>TypeScript</span><span>Phaser 3</span><span>Pixel art</span></p>
        <span class="project__more"><span>A játék részletei</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>CuppaMind – Knowledge base and AI memory | CuppaShot</title>
+ <meta name="description" content="CuppaMind – a knowledge base and shared AI memory built on linked notes, a graph and AI answers that cite their sources.">
+ <meta name="author" content="Richárd Pék">
+ <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+ <meta name="theme-color" content="#120b08">
+ <link rel="canonical" href="https://cuppashot.hu/en/projects/cuppamind">
+ <link rel="alternate" hreflang="hu" href="https://cuppashot.hu/projektek/cuppamind">
+ <link rel="alternate" hreflang="en" href="https://cuppashot.hu/en/projects/cuppamind">
+ <link rel="alternate" hreflang="x-default" href="https://cuppashot.hu/en/projects/cuppamind">
+
+ <meta property="og:type" content="website">
+ <meta property="og:site_name" content="CuppaShot">
+ <meta property="og:title" content="CuppaMind – Knowledge base and shared AI memory | CuppaShot">
+ <meta property="og:description" content="A knowledge base and shared AI memory with linked notes, views, a graph and AI answers that cite their sources.">
+ <meta property="og:image" content="https://cuppashot.hu/assets/img/og-image.jpg">
+ <meta property="og:image:width" content="1024">
+ <meta property="og:image:height" content="571">
+ <meta property="og:image:alt" content="CuppaShot – CuppaMind">
+ <meta property="og:url" content="https://cuppashot.hu/en/projects/cuppamind">
+ <meta property="og:locale" content="en_US">
+ <meta property="og:locale:alternate" content="hu_HU">
+
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="CuppaMind – Knowledge base and shared AI memory">
+ <meta name="twitter:description" content="A knowledge base and shared AI memory with source-citing AI answers, SQLite FTS and MCP integration.">
+ <meta name="twitter:image" content="https://cuppashot.hu/assets/img/og-image.jpg">
+
+ <link rel="icon" href="/favicon.ico" sizes="any">
+ <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png?v=2">
+ <link rel="icon" type="image/png" sizes="96x96" href="/assets/img/favicon-96.png?v=2">
+ <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png?v=2">
+ <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png?v=2">
+ <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=2">
+ <link rel="manifest" href="/site.webmanifest">
+
+ <script type="application/ld+json">
+ {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     { "@type": "ListItem", "position": 1, "name": "CuppaShot", "item": "https://cuppashot.hu/en" },
+     { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://cuppashot.hu/en/projects" },
+     { "@type": "ListItem", "position": 3, "name": "CuppaMind", "item": "https://cuppashot.hu/en/projects/cuppamind" }
+    ]
+   },
+   {
+    "@type": "SoftwareApplication",
+    "name": "CuppaMind",
+    "applicationCategory": "ProductivityApplication",
+    "operatingSystem": "Web, Linux",
+    "url": "https://cuppashot.hu/en/projects/cuppamind",
+    "description": "A knowledge base and shared AI memory with linked notes, views, a graph and AI answers that cite their sources.",
+    "author": { "@type": "Person", "name": "Richárd Pék", "url": "https://cuppashot.hu/" }
+   }
+  ]
+ }
+ </script>
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Rubik:wght@500;700;800&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+ <a class="skip-link" href="#tartalom">Skip to content</a>
+
+ <header class="nav" id="nav">
+  <div class="container nav__inner">
+   <a href="/en" class="brand" aria-label="CuppaShot – home">
+    <img src="/assets/img/favicon-64.png?v=2" alt="" width="32" height="32" class="brand__icon">
+    <span class="brand__name">Cuppa<span>Shot</span></span>
+   </a>
+   <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+    <a href="/en">Home</a>
+    <a href="/en/services">Services</a>
+    <a href="/en/projects" class="is-active" aria-current="page">Projects</a>
+    <a href="/en/process">Process</a>
+    <a href="/en/contact">Contact</a>
+    <a href="/projektek/cuppamind" class="lang-switch" hreflang="hu" lang="hu" aria-label="Váltás magyarra">HU · Magyar</a>
+   </nav>
+   <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+   </button>
+  </div>
+ </header>
+
+ <main id="tartalom">
+  <section class="proj-hero">
+   <div class="container">
+    <a href="/en/projects" class="back-link">
+     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+     Back to projects
+    </a>
+
+    <div class="proj-shell">
+     <div class="project__bar">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="project__file">cuppamind.brew</span>
+      <span class="chip chip--live"><span class="dot dot--live"></span> SaaS</span>
+     </div>
+     <div class="proj-shell__body">
+      <p class="project__origin">Roasted: 2026.11 · Origin: shared AI memory</p>
+      <h1 class="proj-shell__title">CuppaMind</h1>
+      <p class="proj-shell__sub">Knowledge base and shared AI memory</p>
+      <p class="proj-shell__lead">
+       A knowledge base: linked notes, queryable views, tables, a graph and AI answers that cite their sources. AI agents read and write with permissions.
+      </p>
+      <p class="tags">
+       <span>Python</span><span>FastAPI</span><span>SQLite FTS</span><span>JavaScript</span><span>REST API</span>
+      </p>
+      <!-- CUPPAMIND_URL: a CuppaMind-gombok közös célja (assets/js/main.js) -->
+      <div class="hero__cta" style="margin-top:1.4rem;margin-bottom:0;">
+       <a href="https://cuppamind.hu/en" data-cuppamind-link="en" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Go to CuppaMind →</a>
+       <a href="/cuppamind-en" class="btn btn--ghost">About CuppaMind</a>
+       <a href="/cuppamind" class="btn btn--ghost" hreflang="hu" lang="hu">Magyar</a>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+
+  <section class="section">
+   <div class="container detail-grid detail-grid--single">
+    <div class="detail-panel reveal">
+     <h2>Key features</h2>
+     <p>
+      CuppaMind lets people and AI agents work from the same clean, traceable knowledge base – without guesswork, with cited sources and transparent permissions.
+     </p>
+     <ul class="detail-list">
+      <li>Shared data model: notes, blocks, backlinks, views, tables and a graph</li>
+      <li>AI answers that cite their sources, with AI-suggested content clearly marked</li>
+      <li>REST API and MCP integration with permissions, plus export and import</li>
+     </ul>
+    </div>
+   </div>
+  </section>
+
+  <section class="section section--alt" data-nosnippet>
+   <div class="container">
+    <header class="section__head reveal" style="margin-bottom:2rem;">
+     <p class="section__label"><span>Next</span> More projects</p>
+     <h2>Have a look at the others</h2>
+    </header>
+    <div class="other-grid">
+     <a href="/en/projects/magma" class="other-card reveal">
+      <div class="other-card__top">
+       <h3>MAGMA</h3>
+       <span class="chip chip--main"><span class="dot dot--live"></span> Main project</span>
+      </div>
+      <p>Modular Application and Practical Management Assistant + 4Fund campaign.</p>
+     </a>
+     <a href="/en/projects/kaptar" class="other-card reveal">
+      <div class="other-card__top">
+       <h3>Kaptár</h3>
+       <span class="chip chip--live"><span class="dot dot--live"></span> Active</span>
+      </div>
+      <p>A multi-agent AI workspace with assigned roles.</p>
+     </a>
+     <a href="/en/projects/ksk" class="other-card reveal">
+      <div class="other-card__top">
+       <h3>KSK</h3>
+       <span class="chip chip--side"><span class="dot dot--side"></span> Side project</span>
+      </div>
+      <p>A personality and competency questionnaire with 4,525 questions.</p>
+     </a>
+    </div>
+   </div>
+  </section>
+ </main>
+
+ <footer class="footer" data-nosnippet>
+  <div class="container footer__inner">
+   <a href="/en" class="brand">
+    <img src="/assets/img/favicon-64.png?v=2" alt="" width="28" height="28" class="brand__icon">
+    <span class="brand__name">Cuppa<span>Shot</span></span>
+   </a>
+   <nav class="footer__nav" aria-label="Footer navigation">
+    <a href="/en">Home</a>
+    <a href="/en/services">Services</a>
+    <a href="/en/projects" aria-current="page">Projects</a>
+    <a href="/en/process">Process</a>
+    <a href="/en/contact">Contact</a>
+    <a href="/cuppamind-en">CuppaMind</a>
+   </nav>
+   <div class="footer__meta">
+    <p>Brewed with coffee and code in Miskolc.</p>
+    <p class="footer__copy">© <span id="year">2026</span> CuppaShot · Richárd Pék</p>
+   </div>
+  </div>
+ </footer>
+
+ <script src="/assets/js/main.js" defer></script>
+ <script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+ </script>
+ <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

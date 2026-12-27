@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Kaptár – Multi-agent AI workspace | CuppaShot</title>
+ <meta name="description" content="Kaptár – a local, web-based multi-agent AI workspace where Claude, ChatGPT (Codex) and Gemini agents work with assigned roles, code review and approval.">
+ <meta name="author" content="Richárd Pék">
+ <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+ <meta name="theme-color" content="#120b08">
+ <link rel="canonical" href="https://cuppashot.hu/en/projects/kaptar">
+ <link rel="alternate" hreflang="hu" href="https://cuppashot.hu/projektek/kaptar">
+ <link rel="alternate" hreflang="en" href="https://cuppashot.hu/en/projects/kaptar">
+ <link rel="alternate" hreflang="x-default" href="https://cuppashot.hu/en/projects/kaptar">
+
+ <meta property="og:type" content="website">
+ <meta property="og:site_name" content="CuppaShot">
+ <meta property="og:title" content="Kaptár – Multi-agent AI workspace | CuppaShot">
+ <meta property="og:description" content="A shared workspace for Claude, ChatGPT (Codex) and Gemini agents with assigned roles, approval and phone access.">
+ <meta property="og:image" content="https://cuppashot.hu/assets/img/og-image.jpg">
+ <meta property="og:image:width" content="1024">
+ <meta property="og:image:height" content="571">
+ <meta property="og:image:alt" content="CuppaShot – Kaptár">
+ <meta property="og:url" content="https://cuppashot.hu/en/projects/kaptar">
+ <meta property="og:locale" content="en_US">
+ <meta property="og:locale:alternate" content="hu_HU">
+
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Kaptár – Multi-agent AI workspace">
+ <meta name="twitter:description" content="A local web system for coordinating several AI agents, with code review and logging.">
+ <meta name="twitter:image" content="https://cuppashot.hu/assets/img/og-image.jpg">
+
+ <link rel="icon" href="/favicon.ico" sizes="any">
+ <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png?v=2">
+ <link rel="icon" type="image/png" sizes="96x96" href="/assets/img/favicon-96.png?v=2">
+ <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png?v=2">
+ <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png?v=2">
+ <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=2">
+ <link rel="manifest" href="/site.webmanifest">
+
+ <script type="application/ld+json">
+ {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     { "@type": "ListItem", "position": 1, "name": "CuppaShot", "item": "https://cuppashot.hu/en" },
+     { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://cuppashot.hu/en/projects" },
+     { "@type": "ListItem", "position": 3, "name": "Kaptár", "item": "https://cuppashot.hu/en/projects/kaptar" }
+    ]
+   },
+   {
+    "@type": "SoftwareApplication",
+    "name": "Kaptár",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Linux, Web",
+    "url": "https://cuppashot.hu/en/projects/kaptar",
+    "description": "A multi-agent AI workspace where Claude, ChatGPT (Codex) and Gemini agents plan, review and work in assigned roles.",
+    "author": { "@type": "Person", "name": "Richárd Pék", "url": "https://cuppashot.hu/" }
+   }
+  ]
+ }
+ </script>
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Rubik:wght@500;700;800&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+ <a class="skip-link" href="#tartalom">Skip to content</a>
+
+ <header class="nav" id="nav">
+  <div class="container nav__inner">
+   <a href="/en" class="brand" aria-label="CuppaShot – home">
+    <img src="/assets/img/favicon-64.png?v=2" alt="" width="32" height="32" class="brand__icon">
+    <span class="brand__name">Cuppa<span>Shot</span></span>
+   </a>
+   <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+    <a href="/en">Home</a>
+    <a href="/en/services">Services</a>
+    <a href="/en/projects" class="is-active" aria-current="page">Projects</a>
+    <a href="/en/process">Process</a>
+    <a href="/en/contact">Contact</a>
+    <a href="/projektek/kaptar" class="lang-switch" hreflang="hu" lang="hu" aria-label="Váltás magyarra">HU · Magyar</a>
+   </nav>
+   <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+   </button>
+  </div>
+ </header>
+
+ <main id="tartalom">
+  <section class="proj-hero">
+   <div class="container">
+    <a href="/en/projects" class="back-link">
+     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+     Back to projects
+    </a>
+
+    <div class="proj-shell">
+     <div class="project__bar">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="project__file">kaptar.brew</span>
+      <span class="chip chip--live"><span class="dot dot--live"></span> Active</span>
+     </div>
+     <div class="proj-shell__body">
+      <p class="project__origin">Roasted: 2026.11 – · Origin: local server</p>
+      <h1 class="proj-shell__title">Kaptár</h1>
+      <p class="proj-shell__sub">Multi-agent AI workspace</p>
+      <p class="proj-shell__lead">
+       A local web system in which Claude, ChatGPT (Codex) and Gemini agents work in assigned roles: one plans, another reviews, they discuss in a shared chat, and the owner approves.
+      </p>
+      <p class="tags">
+       <span>Python</span><span>FastAPI</span><span>JavaScript</span><span>REST API</span><span>Linux</span><span>systemd</span>
+      </p>
+     </div>
+    </div>
+   </div>
+  </section>
+
+  <section class="section">
+   <div class="container detail-grid">
+    <div class="detail-panel reveal">
+     <h2>How does it work?</h2>
+     <p>
+      Instead of a single model, several AI agents with different strengths work in one shared process – within controlled limits, with the final decision and approval always in human hands.
+     </p>
+     <ul class="detail-list">
+      <li>Task management and role assignment between planning and reviewing agents</li>
+      <li>Code review, owner approval gates and a traceable log</li>
+      <li>Quota monitoring and resource control across several AI providers</li>
+      <li>An interface also available from a phone, over an encrypted private connection</li>
+     </ul>
+    </div>
+
+    <aside class="detail-panel reveal">
+     <h2>Specification</h2>
+     <dl class="spec-list">
+      <div>
+       <dt>Status</dt>
+       <dd>Active – in daily use and in development</dd>
+      </div>
+      <div>
+       <dt>Agents</dt>
+       <dd>Claude, ChatGPT (Codex), Gemini</dd>
+      </div>
+      <div>
+       <dt>Backend</dt>
+       <dd>Python, FastAPI, REST API</dd>
+      </div>
+      <div>
+       <dt>Hosting</dt>
+       <dd>Linux, systemd background service, encrypted access</dd>
+      </div>
+     </dl>
+    </aside>
+   </div>
+  </section>
+
+  <section class="section section--alt" id="demo">
+   <div class="container">
+    <div class="video-box reveal">
+     <div class="fund-box__head">
+      <div>
+       <p class="section__label"><span>Video</span> Demo</p>
+       <h2>Kaptár in action</h2>
+       <p>See how AI agents work together in assigned roles in Kaptár.</p>
+      </div>
+      <a href="https://youtu.be/4lbHWDcLNXE" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">
+       Open on YouTube
+       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+     </div>
+     <div class="video-frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/4lbHWDcLNXE" title="Kaptár | The multi-agent AI workspace" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+     </div>
+    </div>
+   </div>
+  </section>
+
+  <section class="section" data-nosnippet>
+   <div class="container">
+    <header class="section__head reveal" style="margin-bottom:2rem;">
+     <p class="section__label"><span>Next</span> More projects</p>
+     <h2>Have a look at the others</h2>
+    </header>
+    <div class="other-grid">
+     <a href="/en/projects/magma" class="other-card reveal">
+      <div class="other-card__top">
+       <h3>MAGMA</h3>
+       <span class="chip chip--main"><span class="dot dot--live"></span> Main project</span>
+      </div>
+      <p>Modular Application and Practical Management Assistant + 4Fund campaign.</p>
+     </a>
+     <a href="/en/projects/cuppamind" class="other-card reveal">
+      <div class="other-card__top">
+       <h3>CuppaMind</h3>
+       <span class="chip chip--live"><span class="dot dot--live"></span> SaaS</span>
+      </div>
+      <p>Knowledge base and shared AI memory.</p>
+     </a>
+     <a href="/en/projects/ksk" class="other-card reveal">
+      <div class="other-card__top">
+       <h3>KSK</h3>
+       <span class="chip chip--side"><span class="dot dot--side"></span> Side project</span>
+      </div>
+      <p>A personality and competency questionnaire with 4,525 questions.</p>
+     </a>
+    </div>
+   </div>
+  </section>
+ </main>
+
+ <footer class="footer" data-nosnippet>
+  <div class="container footer__inner">
+   <a href="/en" class="brand">
+    <img src="/assets/img/favicon-64.png?v=2" alt="" width="28" height="28" class="brand__icon">
+    <span class="brand__name">Cuppa<span>Shot</span></span>
+   </a>
+   <nav class="footer__nav" aria-label="Footer navigation">
+    <a href="/en">Home</a>
+    <a href="/en/services">Services</a>
+    <a href="/en/projects" aria-current="page">Projects</a>
+    <a href="/en/process">Process</a>
+    <a href="/en/contact">Contact</a>
+    <a href="/cuppamind-en">CuppaMind</a>
+   </nav>
+   <div class="footer__meta">
+    <p>Brewed with coffee and code in Miskolc.</p>
+    <p class="footer__copy">© <span id="year">2026</span> CuppaShot · Richárd Pék</p>
+   </div>
+  </div>
+ </footer>
+
+ <script src="/assets/js/main.js" defer></script>
+ <script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+ </script>
+ <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

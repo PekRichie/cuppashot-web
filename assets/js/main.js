@@ -5,6 +5,7 @@ const CUPPAMIND_URL = "https://cuppamind.hu";
 (() => {
   "use strict";
   document.documentElement.classList.add("js");
+  const en = document.documentElement.lang.startsWith("en");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* ---------- CuppaMind linkek központi célja ---------- */
@@ -30,7 +31,7 @@ const CUPPAMIND_URL = "https://cuppamind.hu";
   if (nav && toggle && links) {
     const setMenu = (open) => {
       toggle.setAttribute("aria-expanded", String(open));
-      toggle.setAttribute("aria-label", open ? "Menü bezárása" : "Menü megnyitása");
+      toggle.setAttribute("aria-label", en ? (open ? "Close menu" : "Open menu") : (open ? "Menü bezárása" : "Menü megnyitása"));
       links.classList.toggle("is-open", open);
       nav.classList.toggle("menu-open", open);
     };
@@ -71,7 +72,7 @@ const CUPPAMIND_URL = "https://cuppamind.hu";
   }
 
   /* ---------- Számlálók ---------- */
-  const fmt = new Intl.NumberFormat("hu-HU");
+  const fmt = new Intl.NumberFormat(en ? "en-GB" : "hu-HU");
   const countUp = (el) => {
     const target = Number(el.dataset.count);
     const suffix = el.dataset.suffix || "";
@@ -209,7 +210,7 @@ const CUPPAMIND_URL = "https://cuppamind.hu";
       const email = copyBtn.dataset.email;
       try {
         await navigator.clipboard.writeText(email);
-        showToast("☕ Másolva: " + email);
+        showToast((en ? "☕ Copied: " : "☕ Másolva: ") + email);
       } catch {
         showToast(email);
       }
