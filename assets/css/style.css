@@ -57,7 +57,7 @@ body::before {
 }
 img { max-width: 100%; display: block; }
 a { color: inherit; }
-h1, h2, h3 { font-family: var(--font-head); color: var(--crema); line-height: 1.1; margin: 0; }
+h1, h2, h3, h4 { font-family: var(--font-head); color: var(--crema); line-height: 1.1; margin: 0; }
 p { margin: 0 0 1em; }
 ::selection { background: var(--gold); color: var(--bg); }
 
@@ -478,11 +478,11 @@ p { margin: 0 0 1em; }
     linear-gradient(180deg, rgba(255,228,200,.06), rgba(255,228,200,.015));
   box-shadow: 0 0 0 1px rgba(255, 196, 168, .08), 0 30px 70px -40px rgba(255, 170, 130, .45);
 }
-.project--featured h3 { color: var(--spark-hot); text-shadow: 0 0 24px rgba(255, 196, 168, .35); }
+.project--featured h3, .project--featured h4 { color: var(--spark-hot); text-shadow: 0 0 24px rgba(255, 196, 168, .35); }
 .project--link { display: flex; flex-direction: column; text-decoration: none; cursor: pointer; }
 .project__body { padding: 1.6rem 1.6rem 1.5rem; display: flex; flex-direction: column; flex: 1; }
 .project__origin { font: 400 .76rem/1.4 var(--font-mono); color: var(--dim); margin-bottom: .9rem; }
-.project h3 { font-size: 1.9rem; font-weight: 700; margin-bottom: .3rem; }
+.project h3, .project h4 { font-size: 1.9rem; font-weight: 700; margin-bottom: .3rem; }
 .project__sub { color: var(--spark); font-weight: 500; margin-bottom: .9rem; }
 .project__body > p:not([class]) { color: var(--muted); }
 .project__notes { list-style: none; padding: 0; margin: 0 0 1.2rem; display: grid; gap: .4rem; }
@@ -1143,4 +1143,53 @@ p { margin: 0 0 1em; }
 }
 @media (max-width: 600px) {
   .saas-pricing { grid-template-columns: 1fr; }
+}
+
+/* =========================================================
+   Projektkategóriák (Alkalmazások, Játékok)
+   ========================================================= */
+.category-nav { display: flex; flex-wrap: wrap; gap: .7rem; margin: -1.5rem 0 3.5rem; }
+.category-nav a {
+  display: inline-flex; align-items: center; gap: .6rem;
+  min-height: 44px; padding: .55rem 1.1rem; border-radius: 999px;
+  border: 1px solid var(--line-strong); background: var(--surface);
+  color: var(--crema); font-weight: 500; text-decoration: none;
+  transition: border-color .25s, background .25s;
+}
+.category-nav a:hover { border-color: var(--gold); background: var(--surface-2); }
+.category-nav span { font: 500 .78rem/1 var(--font-mono); color: var(--gold); }
+
+.category + .category { margin-top: clamp(4rem, 8vw, 6rem); }
+.section .category__title {
+  font-size: clamp(1.9rem, 3.8vw, 2.7rem);
+  padding-bottom: 1rem; margin-bottom: 2rem;
+  border-bottom: 1px solid var(--line-strong);
+}
+.subcategory + .subcategory { margin-top: 3rem; }
+.subcategory__head { margin-bottom: 1.3rem; }
+.subcategory__head h3 { font-size: 1.35rem; color: var(--spark); margin-bottom: .25rem; }
+.subcategory__head p { margin: 0; color: var(--muted); }
+
+/* Egymagában álló, képes kártya */
+.project--wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+.project--wide .project__bar { grid-column: 1 / -1; }
+.project__media { min-width: 0; border-right: 1px solid var(--line); background: #0d0806; }
+.project__media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.project__media--mesh { display: grid; place-items: center; padding: 1.4rem; }
+.project__media--mesh svg { display: block; width: 100%; max-width: 380px; height: auto; }
+
+/* Játékoldal: borító és képernyőképek */
+.proj-shell__cover { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--line); }
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.shot { margin: 0; border-radius: var(--radius); border: 1px solid var(--line); background: var(--bg-2); overflow: hidden; }
+.shot img { display: block; width: 100%; height: auto; }
+.shot figcaption { padding: .8rem 1.1rem; color: var(--muted); font-size: .92rem; }
+
+@media (max-width: 900px) {
+  .project--wide { grid-template-columns: minmax(0, 1fr); }
+  .project__media { border-right: 0; border-bottom: 1px solid var(--line); }
+  .project__media--mesh svg { max-width: 260px; }
+}
+@media (max-width: 600px) {
+  .shots { grid-template-columns: minmax(0, 1fr); }
 }

@@ -3,8 +3,8 @@
 <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width, initial-scale=1">
- <title>Projektek – MAGMA, CuppaMind, Kaptár, KSK | CuppaShot</title>
- <meta name="description" content="CuppaShot projektek – AI-ágensekkel épített, működő rendszerek: MAGMA, CuppaMind, Kaptár és KSK.">
+ <title>Projektek – Alkalmazások és játékok | CuppaShot</title>
+ <meta name="description" content="CuppaShot projektek – alkalmazások és játékok: MAGMA, KSK, Cuppa 3D Model Viewer, CuppaMind, Kaptár és Never Island.">
  <meta name="author" content="Pék Richárd">
  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
  <meta name="theme-color" content="#120b08">
@@ -13,7 +13,7 @@
  <meta property="og:type" content="website">
  <meta property="og:site_name" content="CuppaShot">
  <meta property="og:title" content="Projektek a pörkölőből | CuppaShot">
- <meta property="og:description" content="AI-ágensekkel épített, működő rendszerek: MAGMA, CuppaMind, Kaptár és KSK.">
+ <meta property="og:description" content="Alkalmazások és játékok, AI-ágensekkel építve: MAGMA, KSK, Cuppa 3D Model Viewer, CuppaMind, Kaptár és Never Island.">
  <meta property="og:image" content="https://cuppashot.hu/assets/img/og-image.jpg">
  <meta property="og:image:width" content="1024">
  <meta property="og:image:height" content="571">
@@ -23,7 +23,7 @@
 
  <meta name="twitter:card" content="summary_large_image">
  <meta name="twitter:title" content="Projektek a pörkölőből | CuppaShot">
- <meta name="twitter:description" content="AI-ágensekkel épített, működő rendszerek: MAGMA, CuppaMind, Kaptár és KSK.">
+ <meta name="twitter:description" content="Alkalmazások és játékok, AI-ágensekkel építve: MAGMA, KSK, Cuppa 3D Model Viewer, CuppaMind, Kaptár és Never Island.">
  <meta name="twitter:image" content="https://cuppashot.hu/assets/img/og-image.jpg">
 
  <link rel="icon" href="/favicon.ico" sizes="any">
@@ -68,10 +68,24 @@
     <header class="section__head reveal">
      <p class="section__label"><span>02</span> Frissen pörkölt</p>
      <h1>Projektek a pörkölőből</h1>
-     <p class="section__sub">AI-ágensekkel épített, működő rendszerek. Mindegyiknél én írtam a specifikációt, én osztottam ki a munkát, és méréssel fogadtam el az eredményt.</p>
+     <p class="section__sub">Alkalmazások és játékok, AI-ágensekkel építve. Mindegyiknél én írtam a specifikációt, én osztottam ki a munkát, és méréssel fogadtam el az eredményt.</p>
     </header>
 
-    <div class="projects">
+    <nav class="category-nav reveal" aria-label="Projektkategóriák">
+     <a href="#alkalmazasok">Alkalmazások <span>5</span></a>
+     <a href="#jatekok">Játékok <span>1</span></a>
+    </nav>
+
+    <!-- ============ ALKALMAZÁSOK ============ -->
+    <section class="category" id="alkalmazasok" aria-labelledby="alkalmazasok-cim">
+     <h2 class="category__title reveal" id="alkalmazasok-cim">Alkalmazások</h2>
+
+     <section class="subcategory" aria-labelledby="ceges">
+      <header class="subcategory__head reveal">
+       <h3 id="ceges">Céges alkalmazások</h3>
+       <p>Szervezetek, csapatok és HR mindennapi munkájához.</p>
+      </header>
+      <div class="projects">
      <a class="project project--featured project--link reveal" href="/projektek/magma">
       <div class="project__bar">
        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -80,7 +94,7 @@
       </div>
       <div class="project__body">
        <p class="project__origin">Pörkölés: 2026.04 – · Eredet: SaaS</p>
-       <h3>MAGMA</h3>
+       <h4>MAGMA</h4>
        <p class="project__sub">Moduláris Alkalmazás és Gyakorlati Management Asszisztens</p>
        <p>Projektek, feladatok, munkanapló, jegykezelés, értekezletek, hangulatmérés és riportok, bejelentkezéssel és jogosultságkezeléssel.</p>
        <ul class="project__notes">
@@ -91,47 +105,6 @@
        <span class="project__more"><span>Részletek és 4Fund támogatás</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </div>
      </a>
-
-     <article class="project reveal">
-      <div class="project__bar">
-       <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-       <span class="project__file">cuppamind.brew</span>
-       <span class="chip chip--live"><span class="dot dot--live"></span> SaaS</span>
-      </div>
-      <div class="project__body">
-       <p class="project__origin">Pörkölés: 2026.11 · Eredet: közös AI-memória</p>
-       <h3>CuppaMind</h3>
-       <p class="project__sub">Tudásbázis és közös AI-memória</p>
-       <p>Hivatkozott jegyzetek, lekérdezhető nézetek, táblák, gráf és forrásra hivatkozó AI-válaszok. Az ágensek jogosultságokkal olvasnak és írnak bele.</p>
-       <p class="tags"><span>Python</span><span>FastAPI</span><span>SQLite FTS</span><span>JavaScript</span></p>
-       <!-- CUPPAMIND_URL: a CuppaMind-gombok közös célja (assets/js/main.js) -->
-       <div class="project__actions" style="margin-top:auto;">
-        <a class="btn btn--small btn--primary" href="https://cuppamind.hu" data-cuppamind-link="hu" target="_blank" rel="noopener noreferrer">Tovább a CuppaMind-ra →</a>
-        <a class="btn btn--small btn--ghost" href="/projektek/cuppamind">Részletek</a>
-       </div>
-      </div>
-     </article>
-
-     <a class="project project--link reveal" href="/projektek/kaptar">
-      <div class="project__bar">
-       <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-       <span class="project__file">kaptar.brew</span>
-       <span class="chip chip--live"><span class="dot dot--live"></span> Aktív</span>
-      </div>
-      <div class="project__body">
-       <p class="project__origin">Pörkölés: 2026.11 – · Eredet: helyi szerver</p>
-       <h3>Kaptár</h3>
-       <p class="project__sub">Többágenses AI-munkakörnyezet</p>
-       <p>Helyi webes rendszer, amelyben Claude, ChatGPT és Gemini ágensek szereposztással dolgoznak: az egyik tervez, a másik felülvizsgál, a tulajdonos jóváhagy.</p>
-       <ul class="project__notes">
-        <li>Feladatkezelés, kódfelülvizsgálat, visszakövethető napló</li>
-        <li>Telefonról is elérhető, titkosított kapcsolaton</li>
-       </ul>
-       <p class="tags"><span>Python</span><span>FastAPI</span><span>JavaScript</span><span>systemd</span></p>
-       <span class="project__more"><span>Projekt részletei</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </div>
-     </a>
-
      <a class="project project--link reveal" href="/projektek/ksk">
       <div class="project__bar">
        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -140,7 +113,7 @@
       </div>
       <div class="project__body">
        <p class="project__origin">Pörkölés: 2026.07 – · Eredet: HR</p>
-       <h3>KSK</h3>
+       <h4>KSK</h4>
        <p class="project__sub">Személyiség- és kompetenciakérdőív</p>
        <p>Modulokba szervezett kérdésbank, amely feltárja a kitöltő személyiségét, kompetenciáit és motivációit, pozíciót ajánl, és PDF-értékelést készít.</p>
        <ul class="project__notes">
@@ -151,21 +124,112 @@
        <span class="project__more"><span>Projekt részletei</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </div>
      </a>
-     <a class="project project--link reveal" href="/viewer">
+      </div>
+     </section>
+
+     <section class="subcategory" aria-labelledby="irodai">
+      <header class="subcategory__head reveal">
+       <h3 id="irodai">Irodai alkalmazások</h3>
+       <p>Fájlok gyors megnyitásához és áttekintéséhez.</p>
+      </header>
+      <div class="projects">
+     <a class="project project--link project--wide reveal" href="/viewer">
       <div class="project__bar">
        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
        <span class="project__file">viewer.brew</span>
        <span class="chip chip--side"><span class="dot dot--side"></span> Android</span>
       </div>
+      <div class="project__media project__media--mesh"><svg viewBox="0 0 450 330" aria-hidden="true"><defs><linearGradient id="viewer-warm" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffce91"/><stop offset="1" stop-color="#cc7138"/></linearGradient></defs>
+<path d="M37 249 221 160 410 247 225 324Z M77 268 260 179 M116 288 298 197 M155 306 337 215 M80 228 269 307 M120 209 310 289 M162 189 352 270" fill="none" stroke="#573d2d" stroke-width="1"/>
+<path d="M224 40 310 89 334 177 277 254 163 252 111 175 136 89Z" fill="#6a3b22" fill-opacity=".72"/>
+<path d="M224 40 310 89 334 177 277 254 163 252 111 175 136 89Z M224 40 165 136 136 89 270 135 310 89 M224 40 270 135 334 177 219 211 277 254 270 135 165 136 111 175 219 211 163 252 165 136 219 211 270 135" fill="none" stroke="url(#viewer-warm)" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="224" cy="40" r="4" fill="#fff0d6"/><circle cx="219" cy="211" r="3" fill="#ffe1b4"/><circle cx="270" cy="135" r="3" fill="#ffe1b4"/><circle cx="165" cy="136" r="3" fill="#ffe1b4"/>
+</svg></div>
       <div class="project__body">
-       <h3>Cuppa 3D Model Viewer</h3>
+       <h4>Cuppa 3D Model Viewer</h4>
        <p class="project__sub">3D-modellek és animációk előnézete</p>
        <p>Nyiss meg 3D-modelleket, animált képeket és ZIP-be csomagolt modelleket Androidon, a fájl feltöltése nélkül.</p>
        <p class="tags"><span>Android</span><span>GLB</span><span>Animáció</span></p>
-       <span class="project__more">Projekt részletei</span>
+       <span class="project__more"><span>Projekt részletei</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </div>
      </a>
-    </div>
+      </div>
+     </section>
+
+     <section class="subcategory" aria-labelledby="ai-rendszerek">
+      <header class="subcategory__head reveal">
+       <h3 id="ai-rendszerek">AI-rendszerek</h3>
+       <p>Közös tudás és összehangolt munka AI-ágensekkel.</p>
+      </header>
+      <div class="projects">
+     <article class="project reveal">
+      <div class="project__bar">
+       <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+       <span class="project__file">cuppamind.brew</span>
+       <span class="chip chip--live"><span class="dot dot--live"></span> SaaS</span>
+      </div>
+      <div class="project__body">
+       <p class="project__origin">Pörkölés: 2026.11 · Eredet: közös AI-memória</p>
+       <h4>CuppaMind</h4>
+       <p class="project__sub">Tudásbázis és közös AI-memória</p>
+       <p>Hivatkozott jegyzetek, lekérdezhető nézetek, táblák, gráf és forrásra hivatkozó AI-válaszok. Az ágensek jogosultságokkal olvasnak és írnak bele.</p>
+       <p class="tags"><span>Python</span><span>FastAPI</span><span>SQLite FTS</span><span>JavaScript</span></p>
+       <!-- CUPPAMIND_URL: a CuppaMind-gombok közös célja (assets/js/main.js) -->
+       <div class="project__actions" style="margin-top:auto;">
+        <a class="btn btn--small btn--primary" href="https://cuppamind.hu" data-cuppamind-link="hu" target="_blank" rel="noopener noreferrer">Tovább a CuppaMind-ra →</a>
+        <a class="btn btn--small btn--ghost" href="/projektek/cuppamind">Részletek</a>
+       </div>
+      </div>
+     </article>
+     <a class="project project--link reveal" href="/projektek/kaptar">
+      <div class="project__bar">
+       <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+       <span class="project__file">kaptar.brew</span>
+       <span class="chip chip--live"><span class="dot dot--live"></span> Aktív</span>
+      </div>
+      <div class="project__body">
+       <p class="project__origin">Pörkölés: 2026.11 – · Eredet: helyi szerver</p>
+       <h4>Kaptár</h4>
+       <p class="project__sub">Többágenses AI-munkakörnyezet</p>
+       <p>Helyi webes rendszer, amelyben Claude, ChatGPT és Gemini ágensek szereposztással dolgoznak: az egyik tervez, a másik felülvizsgál, a tulajdonos jóváhagy.</p>
+       <ul class="project__notes">
+        <li>Feladatkezelés, kódfelülvizsgálat, visszakövethető napló</li>
+        <li>Telefonról is elérhető, titkosított kapcsolaton</li>
+       </ul>
+       <p class="tags"><span>Python</span><span>FastAPI</span><span>JavaScript</span><span>systemd</span></p>
+       <span class="project__more"><span>Projekt részletei</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+     </a>
+      </div>
+     </section>
+    </section>
+
+    <!-- ============ JÁTÉKOK ============ -->
+    <section class="category" id="jatekok" aria-labelledby="jatekok-cim">
+     <h2 class="category__title reveal" id="jatekok-cim">Játékok</h2>
+     <div class="projects">
+     <a class="project project--link project--wide reveal" href="/projektek/never-island">
+      <div class="project__bar">
+       <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+       <span class="project__file">never-island.brew</span>
+       <span class="chip chip--tasting"><span class="dot dot--tasting"></span> Fejlesztés alatt</span>
+      </div>
+      <div class="project__media"><img src="/assets/img/never-island/kartya.webp" alt="A Never Island címképe: világítótorony és sziget naplementében" width="1376" height="960" loading="lazy" decoding="async"></div>
+      <div class="project__body">
+       <p class="project__origin">Pörkölés: 2026.12 – · Eredet: saját játék</p>
+       <h4>Never Island</h4>
+       <p class="project__sub">Hangulatos szigeti életszimulátor Androidra</p>
+       <p>Gyújtsd újra egy elhagyott sziget világítótornyát. Gyűjtögess, horgássz, kertészkedj, barátkozz, és fejtsd meg, miért hunyt ki a fény.</p>
+       <ul class="project__notes">
+        <li>Hat játékbeli év, 110 küldetés</li>
+        <li>Teljesen offline, reklám és követés nélkül</li>
+       </ul>
+       <p class="tags"><span>Android</span><span>TypeScript</span><span>Phaser 3</span><span>Pixel art</span></p>
+       <span class="project__more"><span>A játék részletei</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+     </a>
+     </div>
+    </section>
    </div>
   </section>
  </main>
