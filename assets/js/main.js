@@ -1,8 +1,17 @@
 /* CuppaShot – interakciók */
+/* CUPPAMIND_URL: a CuppaMind-gombok közös célja */
+const CUPPAMIND_URL = "https://cuppamind.hu";
+
 (() => {
   "use strict";
   document.documentElement.classList.add("js");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- CuppaMind linkek központi célja ---------- */
+  document.querySelectorAll("[data-cuppamind-link]").forEach((a) => {
+    const lang = a.getAttribute("data-cuppamind-link");
+    a.setAttribute("href", lang === "en" ? CUPPAMIND_URL + "/en" : CUPPAMIND_URL);
+  });
 
   /* ---------- Év a láblécben ---------- */
   const year = document.getElementById("year");
@@ -12,30 +21,36 @@
   const nav = document.getElementById("nav");
   const toggle = document.getElementById("navToggle");
   const links = document.getElementById("navLinks");
-  const onScroll = () => nav.classList.toggle("is-scrolled", window.scrollY > 20);
-  onScroll();
-  window.addEventListener("scroll", onScroll, { passive: true });
+  if (nav) {
+    const onScroll = () => nav.classList.toggle("is-scrolled", window.scrollY > 20);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+  }
 
-  const setMenu = (open) => {
-    toggle.setAttribute("aria-expanded", String(open));
-    toggle.setAttribute("aria-label", open ? "Menü bezárása" : "Menü megnyitása");
-    links.classList.toggle("is-open", open);
-    nav.classList.toggle("menu-open", open);
-  };
-  toggle.addEventListener("click", () => setMenu(toggle.getAttribute("aria-expanded") !== "true"));
-  links.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
+  if (nav && toggle && links) {
+    const setMenu = (open) => {
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Menü bezárása" : "Menü megnyitása");
+      links.classList.toggle("is-open", open);
+      nav.classList.toggle("menu-open", open);
+    };
+    toggle.addEventListener("click", () => setMenu(toggle.getAttribute("aria-expanded") !== "true"));
+    links.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
 
-  /* ---------- Aktív menüpont ---------- */
-  const navAnchors = [...links.querySelectorAll('a[href^="#"]:not(.btn)')];
-  const sections = navAnchors.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
-  const secObserver = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      navAnchors.forEach((a) => a.classList.toggle("is-active", a.getAttribute("href") === "#" + entry.target.id));
-    });
-  }, { rootMargin: "-45% 0px -50% 0px" });
-  sections.forEach((s) => secObserver.observe(s));
+    /* ---------- Aktív menüpont (horgonyos oldalakon) ---------- */
+    const navAnchors = [...links.querySelectorAll('a[href^="#"]:not(.btn)')];
+    const sections = navAnchors.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+    if (sections.length) {
+      const secObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          navAnchors.forEach((a) => a.classList.toggle("is-active", a.getAttribute("href") === "#" + entry.target.id));
+        });
+      }, { rootMargin: "-45% 0px -50% 0px" });
+      sections.forEach((s) => secObserver.observe(s));
+    }
+  }
 
   /* ---------- Reveal animáció ---------- */
   const revealEls = document.querySelectorAll(".reveal");
