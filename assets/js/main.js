@@ -91,7 +91,25 @@ const CUPPAMIND_URL = "https://cuppamind.hu";
       if (entry.isIntersecting) { countUp(entry.target); countObserver.unobserve(entry.target); }
     });
   }, { threshold: 0.6 });
-  document.querySelectorAll("[data-count]").forEach((el) => countObserver.observe(el));
+  /* ---------- Projektek automatikus számolása ----------
+     Minden projektkártya címkét kap a /projektek oldalon: data-projekt="alkalmazas" vagy "jatek".
+     A főoldal és a kategóriagombok ezeket számolják; a HTML-be írt szám csak tartalék. */
+  const countProjects = (doc, kind) => doc.querySelectorAll(kind ? `[data-projekt="${kind}"]` : "[data-projekt]").length;
+  document.querySelectorAll("[data-projekt-db]").forEach((el) => {
+    el.textContent = fmt.format(countProjects(document, el.dataset.projektDb));
+  });
+  const loadProjectCount = async (el) => {
+    try {
+      const res = await fetch("/projektek", { signal: AbortSignal.timeout(4000) });
+      if (!res.ok) return;
+      const n = countProjects(new DOMParser().parseFromString(await res.text(), "text/html"));
+      if (n > 0) el.dataset.count = n;
+    } catch { /* marad a HTML-be írt tartalék szám */ }
+  };
+  document.querySelectorAll("[data-count]").forEach((el) => {
+    if (el.hasAttribute("data-count-projektek")) loadProjectCount(el).then(() => countObserver.observe(el));
+    else countObserver.observe(el);
+  });
 
   /* ---------- Gépelő terminál ---------- */
   const typed = document.getElementById("typed");

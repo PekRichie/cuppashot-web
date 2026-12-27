@@ -71,9 +71,11 @@
      <p class="section__sub">Alkalmazások és játékok, AI-ágensekkel építve. Mindegyiknél én írtam a specifikációt, én osztottam ki a munkát, és méréssel fogadtam el az eredményt.</p>
     </header>
 
+    <!-- Új projekt: a kártyára kerüljön data-projekt="alkalmazas" vagy data-projekt="jatek".
+         Ebből számol az itteni két gomb és a főoldal számlálója is (assets/js/main.js). -->
     <nav class="category-nav reveal" aria-label="Projektkategóriák">
-     <a href="#alkalmazasok">Alkalmazások <span>5</span></a>
-     <a href="#jatekok">Játékok <span>1</span></a>
+     <a href="#alkalmazasok">Alkalmazások <span data-projekt-db="alkalmazas">5</span></a>
+     <a href="#jatekok">Játékok <span data-projekt-db="jatek">1</span></a>
     </nav>
 
     <!-- ============ ALKALMAZÁSOK ============ -->
@@ -86,7 +88,7 @@
        <p>Szervezetek, csapatok és HR mindennapi munkájához.</p>
       </header>
       <div class="projects">
-     <a class="project project--featured project--link reveal" href="/projektek/magma">
+     <a data-projekt="alkalmazas" class="project project--featured project--link reveal" href="/projektek/magma">
       <div class="project__bar">
        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
        <span class="project__file">magma.brew</span>
@@ -105,7 +107,7 @@
        <span class="project__more"><span>Részletek és 4Fund támogatás</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </div>
      </a>
-     <a class="project project--link reveal" href="/projektek/ksk">
+     <a data-projekt="alkalmazas" class="project project--link reveal" href="/projektek/ksk">
       <div class="project__bar">
        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
        <span class="project__file">ksk.brew</span>
@@ -133,7 +135,7 @@
        <p>Fájlok gyors megnyitásához és áttekintéséhez.</p>
       </header>
       <div class="projects">
-     <a class="project project--link project--wide reveal" href="/viewer">
+     <a data-projekt="alkalmazas" class="project project--link project--wide reveal" href="/viewer">
       <div class="project__bar">
        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
        <span class="project__file">viewer.brew</span>
@@ -162,7 +164,7 @@
        <p>Közös tudás és összehangolt munka AI-ágensekkel.</p>
       </header>
       <div class="projects">
-     <article class="project reveal">
+     <article data-projekt="alkalmazas" class="project reveal">
       <div class="project__bar">
        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
        <span class="project__file">cuppamind.brew</span>
@@ -181,7 +183,7 @@
        </div>
       </div>
      </article>
-     <a class="project project--link reveal" href="/projektek/kaptar">
+     <a data-projekt="alkalmazas" class="project project--link reveal" href="/projektek/kaptar">
       <div class="project__bar">
        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
        <span class="project__file">kaptar.brew</span>
@@ -208,7 +210,7 @@
     <section class="category" id="jatekok" aria-labelledby="jatekok-cim">
      <h2 class="category__title reveal" id="jatekok-cim">Játékok</h2>
      <div class="projects">
-     <a class="project project--link project--wide reveal" href="/projektek/never-island">
+     <a data-projekt="jatek" class="project project--link project--wide reveal" href="/projektek/never-island">
       <div class="project__bar">
        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
        <span class="project__file">never-island.brew</span>
