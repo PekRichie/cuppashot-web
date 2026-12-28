@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Visszajelzés – Never Island | CuppaShot</title>
+ <meta name="description" content="Névtelen hibabejelentő és véleményező űrlap a Never Island tesztelőinek.">
+ <meta name="author" content="Pék Richárd">
+ <meta name="robots" content="noindex, follow">
+ <meta name="theme-color" content="#120b08">
+ <link rel="canonical" href="https://cuppashot.hu/projektek/never-island/visszajelzes">
+ <link rel="alternate" hreflang="hu" href="https://cuppashot.hu/projektek/never-island/visszajelzes">
+ <link rel="alternate" hreflang="en" href="https://cuppashot.hu/en/projects/never-island/feedback">
+ <link rel="alternate" hreflang="x-default" href="https://cuppashot.hu/en/projects/never-island/feedback">
+
+ <meta property="og:type" content="website">
+ <meta property="og:site_name" content="CuppaShot">
+ <meta property="og:title" content="Visszajelzés – Never Island">
+ <meta property="og:description" content="Névtelen hibabejelentő és véleményező űrlap a Never Island tesztelőinek.">
+ <meta property="og:image" content="https://cuppashot.hu/assets/img/og-never-island.png">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="Never Island – világítótorony és sziget naplementében">
+ <meta property="og:url" content="https://cuppashot.hu/projektek/never-island/visszajelzes">
+ <meta property="og:locale" content="hu_HU">
+ <meta property="og:locale:alternate" content="en_US">
+
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Visszajelzés – Never Island">
+ <meta name="twitter:description" content="Névtelen hibabejelentő és véleményező űrlap a Never Island tesztelőinek.">
+ <meta name="twitter:image" content="https://cuppashot.hu/assets/img/og-never-island.png">
+
+ <link rel="icon" href="/favicon.ico" sizes="any">
+ <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png?v=2">
+ <link rel="icon" type="image/png" sizes="96x96" href="/assets/img/favicon-96.png?v=2">
+ <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png?v=2">
+ <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png?v=2">
+ <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=2">
+ <link rel="manifest" href="/site.webmanifest">
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Rubik:wght@500;700;800&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+ <a class="skip-link" href="#tartalom">Ugrás a tartalomra</a>
+
+ <header class="nav" id="nav">
+  <div class="container nav__inner">
+   <a href="/" class="brand" aria-label="CuppaShot – főoldal">
+    <img src="/assets/img/favicon-64.png?v=2" alt="" width="32" height="32" class="brand__icon">
+    <span class="brand__name">Cuppa<span>Shot</span></span>
+   </a>
+   <nav class="nav__links" id="navLinks" aria-label="Fő navigáció">
+    <a href="/">Főoldal</a>
+    <a href="/szolgaltatasok">Szolgáltatások</a>
+    <a href="/projektek" class="is-active" aria-current="page">Projektek</a>
+    <a href="/folyamat">Folyamat</a>
+    <a href="/kapcsolat">Kapcsolat</a>
+    <a href="/en/projects/never-island/feedback" class="lang-switch" hreflang="en" lang="en" aria-label="Switch to English">EN · English</a>
+   </nav>
+   <button class="nav__toggle" id="navToggle" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+   </button>
+  </div>
+ </header>
+
+ <main id="tartalom">
+  <section class="proj-hero">
+   <div class="container legal">
+    <a href="/projektek/never-island" class="back-link">
+     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+     Vissza a játékhoz
+    </a>
+    <h1 class="legal__title">Mondd el, mit tapasztaltál</h1>
+    <p class="legal__meta">Never Island · Névtelen űrlap tesztelőknek</p>
+   </div>
+  </section>
+
+  <section class="section urlap-szakasz">
+   <div class="container legal">
+    <p class="urlap__bevezeto">Hibát találtál, vagy csak elmondanád, milyen volt játszani? Írd meg itt. Nem kell nevet vagy e-mail-címet megadnod.</p>
+    <noscript><p class="urlap__baj">Az űrlaphoz engedélyezd a JavaScriptet a böngésződben.</p></noscript>
+
+    <form class="urlap" id="visszajelzes" novalidate>
+     <fieldset class="urlap__fajta">
+      <legend>Miről írsz?</legend>
+      <label class="valaszto"><input type="radio" name="fajta" value="hiba" checked><span><strong>Hibát találtam</strong><small>Valami elromlott, eltűnt vagy furcsán viselkedik.</small></span></label>
+      <label class="valaszto"><input type="radio" name="fajta" value="velemeny"><span><strong>Véleményt írok</strong><small>Mi tetszett, mi nem, és mi hiányzik.</small></span></label>
+     </fieldset>
+
+     <div class="urlap__resz" data-fajta="hiba">
+      <div class="mezo">
+       <label for="m-tortent">Mi történt? <span class="mezo__kell">(kötelező)</span></label>
+       <p class="mezo__sugo" id="s-tortent">Például: „Lefeküdtem aludni, és utána eltűnt a gyorssávból a kapám.”</p>
+       <textarea id="m-tortent" name="tortent" rows="5" maxlength="3000" aria-describedby="s-tortent" required></textarea>
+      </div>
+      <div class="mezo">
+       <label for="m-elotte">Mit csináltál közvetlenül előtte?</label>
+       <p class="mezo__sugo" id="s-elotte">Ha lépésről lépésre leírod, könnyebben megtaláljuk.</p>
+       <textarea id="m-elotte" name="elotte" rows="4" maxlength="2000" aria-describedby="s-elotte"></textarea>
+      </div>
+      <div class="mezo">
+       <label for="m-vart">Mire számítottál helyette?</label>
+       <textarea id="m-vart" name="vart" rows="2" maxlength="1000"></textarea>
+      </div>
+      <div class="urlap__sor">
+       <div class="mezo">
+        <label for="m-hol">Hol történt?</label>
+        <select id="m-hol" name="hol">
+         <option value="">Válassz…</option>
+         <option value="fomenu">Főmenü, karakterkészítő</option>
+         <option value="torony">Világítótorony</option>
+         <option value="falu">Falu, lakók</option>
+         <option value="part">Part, horgászat</option>
+         <option value="kert">Kert, állatok</option>
+         <option value="erdo">Erdő</option>
+         <option value="banya">Barlang, bánya</option>
+         <option value="merules">Merülés, romok</option>
+         <option value="otthon">Otthon, berendezés</option>
+         <option value="felulet">Táska, menük, térkép</option>
+         <option value="egyeb">Máshol vagy több helyen</option>
+        </select>
+       </div>
+       <div class="mezo">
+        <label for="m-suly">Mennyire zavaró?</label>
+        <select id="m-suly" name="suly">
+         <option value="">Válassz…</option>
+         <option value="apro">Apróság</option>
+         <option value="zavaro">Zavaró, de játszható</option>
+         <option value="megakaszt">Nem tudok tovább játszani</option>
+        </select>
+       </div>
+       <div class="mezo">
+        <label for="m-ujra">Előjön újra?</label>
+        <select id="m-ujra" name="ujra">
+         <option value="">Válassz…</option>
+         <option value="mindig">Igen, mindig</option>
+         <option value="neha">Néha</option>
+         <option value="egyszer">Csak egyszer fordult elő</option>
+         <option value="nemtudom">Nem próbáltam</option>
+        </select>
+       </div>
+      </div>
+      <div class="mezo">
+       <span class="mezo__cim" id="c-kepek">Képernyőkép</span>
+       <p class="mezo__sugo" id="s-kepek">Legfeljebb 3 kép. Küldés előtt kicsinyítjük, és a helyadatok is lekerülnek róla.</p>
+       <label class="btn btn--ghost btn--small urlap__kep-gomb"><input type="file" id="m-kepek" accept="image/*" multiple aria-describedby="s-kepek">Kép kiválasztása</label>
+       <ul class="urlap__kepek" id="kepek" aria-labelledby="c-kepek"></ul>
+      </div>
+     </div>
+
+     <div class="urlap__resz" data-fajta="velemeny" hidden>
+      <p class="mezo__sugo">Elég az egyiket kitöltened a négy közül.</p>
+      <fieldset class="mezo pontok">
+       <legend>Összességében hogy tetszett?</legend>
+       <div class="pontok__sor">
+        <span class="pontok__veg">nem jött be</span>
+        <label><input type="radio" name="ertekeles" value="1"><span>1</span></label>
+        <label><input type="radio" name="ertekeles" value="2"><span>2</span></label>
+        <label><input type="radio" name="ertekeles" value="3"><span>3</span></label>
+        <label><input type="radio" name="ertekeles" value="4"><span>4</span></label>
+        <label><input type="radio" name="ertekeles" value="5"><span>5</span></label>
+        <span class="pontok__veg">imádtam</span>
+       </div>
+      </fieldset>
+      <div class="mezo">
+       <label for="m-tetszett">Mi tetszett?</label>
+       <textarea id="m-tetszett" name="tetszett" rows="4" maxlength="3000"></textarea>
+      </div>
+      <div class="mezo">
+       <label for="m-nemtetszett">Mi nem tetszett?</label>
+       <textarea id="m-nemtetszett" name="nemtetszett" rows="4" maxlength="3000"></textarea>
+      </div>
+      <div class="mezo">
+       <label for="m-hianyzik">Mi hiányzik belőle?</label>
+       <textarea id="m-hianyzik" name="hianyzik" rows="4" maxlength="3000"></textarea>
+      </div>
+       <div class="mezo">
+        <label for="m-ido">Mennyit játszottál eddig?</label>
+        <select id="m-ido" name="ido">
+         <option value="">Válassz…</option>
+         <option value="keves">Kevesebb mint 1 órát</option>
+         <option value="par">1–5 órát</option>
+         <option value="sok">5–20 órát</option>
+         <option value="nagyon">Több mint 20 órát</option>
+        </select>
+       </div>
+     </div>
+
+     <fieldset class="urlap__keszulek">
+      <legend>Milyen készüléken játszol?</legend>
+      <p class="mezo__sugo">Nem kötelező, de hibánál sokat segít.</p>
+      <div class="urlap__sor">
+       <div class="mezo">
+        <label for="m-eszkoz">Eszköz</label>
+        <select id="m-eszkoz" name="eszkoz">
+         <option value="">Válassz…</option>
+         <option value="telefon">Telefon</option>
+         <option value="tablet">Tablet</option>
+         <option value="mas">Más</option>
+        </select>
+       </div>
+       <div class="mezo">
+        <label for="m-tipus">Készülék típusa</label>
+        <input id="m-tipus" name="tipus" type="text" maxlength="80" placeholder="pl. Galaxy Tab S9" autocomplete="off">
+       </div>
+       <div class="mezo">
+        <label for="m-android">Android-verzió</label>
+        <input id="m-android" name="android" type="text" maxlength="20" placeholder="pl. 15" autocomplete="off" inputmode="decimal">
+       </div>
+      </div>
+       <div class="mezo">
+        <label for="m-verzio">A játék verziója</label>
+        <input id="m-verzio" name="verzio" type="text" maxlength="40" placeholder="pl. 3.8.0" autocomplete="off" aria-describedby="s-verzio">
+        <p class="mezo__sugo" id="s-verzio">Az alkalmazás adatlapján látod: tartsd nyomva a játék ikonját, majd koppints az információ jelre.</p>
+       </div>
+     </fieldset>
+
+     <div class="urlap__csapda" aria-hidden="true"><label>Website <input type="text" name="weboldal" tabindex="-1" autocomplete="off"></label></div>
+
+     <div class="urlap__nevtelen">
+      <p><strong>Névtelen.</strong> Csak azt kapjuk meg, amit ide beírsz vagy csatolsz. Az IP-címedet az űrlap nem menti el. Kérjük, nevet, e-mail-címet vagy más személyes adatot ne írj bele. Az oldalt kiszolgáló Vercel a működéshez technikai adatokat kezel, erről az <a href="/projektek/never-island/adatvedelem">adatvédelmi irányelvben</a> olvashatsz.</p>
+      <p>Mivel nem tudjuk, ki írt, válaszolni sem tudunk. Ha választ szeretnél, <a href="/kapcsolat">írj e-mailt</a>.</p>
+     </div>
+     <p class="urlap__baj" id="baj" role="alert" hidden></p>
+     <button class="btn btn--primary" type="submit" id="kuldes">Küldés</button>
+    </form>
+
+    <div class="urlap__kesz" id="kesz" tabindex="-1" hidden>
+     <h2>Megkaptuk, köszönjük!</h2>
+     <p>A bejelentés kódja: <strong id="kod"></strong></p>
+     <p class="mezo__sugo">Ha később hivatkoznál rá, ezt a kódot add meg.</p>
+     <button class="btn btn--ghost" type="button" id="ujabb">Írok még egyet</button>
+    </div>
+   </div>
+  </section>
+ </main>
+
+ <footer class="footer" data-nosnippet>
+  <div class="container footer__inner">
+   <a href="/" class="brand">
+    <img src="/assets/img/favicon-64.png?v=2" alt="" width="28" height="28" class="brand__icon">
+    <span class="brand__name">Cuppa<span>Shot</span></span>
+   </a>
+   <nav class="footer__nav" aria-label="Lábléc navigáció">
+    <a href="/">Főoldal</a>
+    <a href="/szolgaltatasok">Szolgáltatások</a>
+    <a href="/projektek" aria-current="page">Projektek</a>
+    <a href="/folyamat">Folyamat</a>
+    <a href="/kapcsolat">Kapcsolat</a>
+    <a href="/cuppamind">CuppaMind</a>
+   </nav>
+   <div class="footer__meta">
+    <p>Kávéval és kóddal főzve Miskolcon.</p>
+    <p class="footer__copy">© <span id="year">2026</span> CuppaShot · Pék Richárd</p>
+   </div>
+  </div>
+ </footer>
+
+ <script src="/assets/js/main.js" defer></script>
+ <script src="/assets/js/visszajelzes.js" defer></script>
+</body>
+</html>

@@ -24,3 +24,9 @@ Elég megnyitni az `index.html`-t böngészőben.
 - A Google Fonts betűtípusok saját tárhelyre költöztetése (GDPR).
 - `.htaccess`: átirányítás HTTPS-re, gyorsítótárazás.
 - Adatvédelmi tájékoztató / impresszum, ha lesz kapcsolati űrlap vagy analitika.
+
+## Visszajelző űrlap (Never Island tesztelők)
+
+- Oldalak: `/projektek/never-island/visszajelzes` és `/en/projects/never-island/feedback` (nem indexeltek, nincsenek a sitemapben).
+- Fogadó: `api/visszajelzes.js`. Zárt (private) Vercel Blob tárolóba ment, IP-címet és böngészőadatot nem. A mezők egy helyen vannak: `api/_mezok.js`.
+- Olvasó: `api/olvaso.js`, csak a projekt `*.vercel.app` címén válaszol, amelyet a Vercel Deployment Protection bejelentkezéshez köt. **Ezt a védelmet ne kapcsold ki**, különben bárki elolvashatja az üzeneteket.

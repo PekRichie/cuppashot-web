@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Feedback – Never Island | CuppaShot</title>
+ <meta name="description" content="Anonymous bug report and feedback form for Never Island testers.">
+ <meta name="author" content="Richárd Pék">
+ <meta name="robots" content="noindex, follow">
+ <meta name="theme-color" content="#120b08">
+ <link rel="canonical" href="https://cuppashot.hu/en/projects/never-island/feedback">
+ <link rel="alternate" hreflang="hu" href="https://cuppashot.hu/projektek/never-island/visszajelzes">
+ <link rel="alternate" hreflang="en" href="https://cuppashot.hu/en/projects/never-island/feedback">
+ <link rel="alternate" hreflang="x-default" href="https://cuppashot.hu/en/projects/never-island/feedback">
+
+ <meta property="og:type" content="website">
+ <meta property="og:site_name" content="CuppaShot">
+ <meta property="og:title" content="Feedback – Never Island">
+ <meta property="og:description" content="Anonymous bug report and feedback form for Never Island testers.">
+ <meta property="og:image" content="https://cuppashot.hu/assets/img/og-never-island.png">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="Never Island – a lighthouse and an island at sunset">
+ <meta property="og:url" content="https://cuppashot.hu/en/projects/never-island/feedback">
+ <meta property="og:locale" content="en_US">
+ <meta property="og:locale:alternate" content="hu_HU">
+
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Feedback – Never Island">
+ <meta name="twitter:description" content="Anonymous bug report and feedback form for Never Island testers.">
+ <meta name="twitter:image" content="https://cuppashot.hu/assets/img/og-never-island.png">
+
+ <link rel="icon" href="/favicon.ico" sizes="any">
+ <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png?v=2">
+ <link rel="icon" type="image/png" sizes="96x96" href="/assets/img/favicon-96.png?v=2">
+ <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png?v=2">
+ <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png?v=2">
+ <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=2">
+ <link rel="manifest" href="/site.webmanifest">
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Rubik:wght@500;700;800&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+ <a class="skip-link" href="#tartalom">Skip to content</a>
+
+ <header class="nav" id="nav">
+  <div class="container nav__inner">
+   <a href="/en" class="brand" aria-label="CuppaShot – home">
+    <img src="/assets/img/favicon-64.png?v=2" alt="" width="32" height="32" class="brand__icon">
+    <span class="brand__name">Cuppa<span>Shot</span></span>
+   </a>
+   <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+    <a href="/en">Home</a>
+    <a href="/en/services">Services</a>
+    <a href="/en/projects" class="is-active" aria-current="page">Projects</a>
+    <a href="/en/process">Process</a>
+    <a href="/en/contact">Contact</a>
+    <a href="/projektek/never-island/visszajelzes" class="lang-switch" hreflang="hu" lang="hu" aria-label="Váltás magyarra">HU · Magyar</a>
+   </nav>
+   <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+   </button>
+  </div>
+ </header>
+
+ <main id="tartalom">
+  <section class="proj-hero">
+   <div class="container legal">
+    <a href="/en/projects/never-island" class="back-link">
+     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+     Back to the game
+    </a>
+    <h1 class="legal__title">Tell us how it went</h1>
+    <p class="legal__meta">Never Island · Anonymous form for testers</p>
+   </div>
+  </section>
+
+  <section class="section urlap-szakasz">
+   <div class="container legal">
+    <p class="urlap__bevezeto">Found a bug, or just want to say what playing was like? Write it here. You don’t need to give a name or an email address.</p>
+    <noscript><p class="urlap__baj">Please turn on JavaScript in your browser to use this form.</p></noscript>
+
+    <form class="urlap" id="visszajelzes" novalidate>
+     <fieldset class="urlap__fajta">
+      <legend>What is it about?</legend>
+      <label class="valaszto"><input type="radio" name="fajta" value="hiba" checked><span><strong>I found a bug</strong><small>Something broke, vanished or behaves oddly.</small></span></label>
+      <label class="valaszto"><input type="radio" name="fajta" value="velemeny"><span><strong>I have feedback</strong><small>What you liked, what you didn’t, and what is missing.</small></span></label>
+     </fieldset>
+
+     <div class="urlap__resz" data-fajta="hiba">
+      <div class="mezo">
+       <label for="m-tortent">What happened? <span class="mezo__kell">(required)</span></label>
+       <p class="mezo__sugo" id="s-tortent">For example: “I went to sleep, and afterwards my hoe was gone from the quick bar.”</p>
+       <textarea id="m-tortent" name="tortent" rows="5" maxlength="3000" aria-describedby="s-tortent" required></textarea>
+      </div>
+      <div class="mezo">
+       <label for="m-elotte">What did you do right before it?</label>
+       <p class="mezo__sugo" id="s-elotte">Step by step is best. It helps us find the cause.</p>
+       <textarea id="m-elotte" name="elotte" rows="4" maxlength="2000" aria-describedby="s-elotte"></textarea>
+      </div>
+      <div class="mezo">
+       <label for="m-vart">What did you expect instead?</label>
+       <textarea id="m-vart" name="vart" rows="2" maxlength="1000"></textarea>
+      </div>
+      <div class="urlap__sor">
+       <div class="mezo">
+        <label for="m-hol">Where did it happen?</label>
+        <select id="m-hol" name="hol">
+         <option value="">Choose…</option>
+         <option value="fomenu">Main menu, character creator</option>
+         <option value="torony">Lighthouse</option>
+         <option value="falu">Village, villagers</option>
+         <option value="part">Beach, fishing</option>
+         <option value="kert">Garden, animals</option>
+         <option value="erdo">Forest</option>
+         <option value="banya">Cave, mine</option>
+         <option value="merules">Diving, ruins</option>
+         <option value="otthon">Home, decorating</option>
+         <option value="felulet">Bag, menus, map</option>
+         <option value="egyeb">Somewhere else or several places</option>
+        </select>
+       </div>
+       <div class="mezo">
+        <label for="m-suly">How bad is it?</label>
+        <select id="m-suly" name="suly">
+         <option value="">Choose…</option>
+         <option value="apro">A small thing</option>
+         <option value="zavaro">Annoying, but playable</option>
+         <option value="megakaszt">I can’t keep playing</option>
+        </select>
+       </div>
+       <div class="mezo">
+        <label for="m-ujra">Does it happen again?</label>
+        <select id="m-ujra" name="ujra">
+         <option value="">Choose…</option>
+         <option value="mindig">Yes, every time</option>
+         <option value="neha">Sometimes</option>
+         <option value="egyszer">It only happened once</option>
+         <option value="nemtudom">I haven’t tried</option>
+        </select>
+       </div>
+      </div>
+      <div class="mezo">
+       <span class="mezo__cim" id="c-kepek">Screenshot</span>
+       <p class="mezo__sugo" id="s-kepek">Up to 3 images. They are made smaller and stripped of location data before sending.</p>
+       <label class="btn btn--ghost btn--small urlap__kep-gomb"><input type="file" id="m-kepek" accept="image/*" multiple aria-describedby="s-kepek">Choose images</label>
+       <ul class="urlap__kepek" id="kepek" aria-labelledby="c-kepek"></ul>
+      </div>
+     </div>
+
+     <div class="urlap__resz" data-fajta="velemeny" hidden>
+      <p class="mezo__sugo">Filling in any one of these four is enough.</p>
+      <fieldset class="mezo pontok">
+       <legend>How did you like it overall?</legend>
+       <div class="pontok__sor">
+        <span class="pontok__veg">not for me</span>
+        <label><input type="radio" name="ertekeles" value="1"><span>1</span></label>
+        <label><input type="radio" name="ertekeles" value="2"><span>2</span></label>
+        <label><input type="radio" name="ertekeles" value="3"><span>3</span></label>
+        <label><input type="radio" name="ertekeles" value="4"><span>4</span></label>
+        <label><input type="radio" name="ertekeles" value="5"><span>5</span></label>
+        <span class="pontok__veg">loved it</span>
+       </div>
+      </fieldset>
+      <div class="mezo">
+       <label for="m-tetszett">What did you like?</label>
+       <textarea id="m-tetszett" name="tetszett" rows="4" maxlength="3000"></textarea>
+      </div>
+      <div class="mezo">
+       <label for="m-nemtetszett">What didn’t you like?</label>
+       <textarea id="m-nemtetszett" name="nemtetszett" rows="4" maxlength="3000"></textarea>
+      </div>
+      <div class="mezo">
+       <label for="m-hianyzik">What is missing?</label>
+       <textarea id="m-hianyzik" name="hianyzik" rows="4" maxlength="3000"></textarea>
+      </div>
+       <div class="mezo">
+        <label for="m-ido">How long have you played so far?</label>
+        <select id="m-ido" name="ido">
+         <option value="">Choose…</option>
+         <option value="keves">Less than 1 hour</option>
+         <option value="par">1–5 hours</option>
+         <option value="sok">5–20 hours</option>
+         <option value="nagyon">More than 20 hours</option>
+        </select>
+       </div>
+     </div>
+
+     <fieldset class="urlap__keszulek">
+      <legend>What do you play on?</legend>
+      <p class="mezo__sugo">Optional, but it helps a lot with bugs.</p>
+      <div class="urlap__sor">
+       <div class="mezo">
+        <label for="m-eszkoz">Device</label>
+        <select id="m-eszkoz" name="eszkoz">
+         <option value="">Choose…</option>
+         <option value="telefon">Phone</option>
+         <option value="tablet">Tablet</option>
+         <option value="mas">Other</option>
+        </select>
+       </div>
+       <div class="mezo">
+        <label for="m-tipus">Model</label>
+        <input id="m-tipus" name="tipus" type="text" maxlength="80" placeholder="e.g. Galaxy Tab S9" autocomplete="off">
+       </div>
+       <div class="mezo">
+        <label for="m-android">Android version</label>
+        <input id="m-android" name="android" type="text" maxlength="20" placeholder="e.g. 15" autocomplete="off" inputmode="decimal">
+       </div>
+      </div>
+       <div class="mezo">
+        <label for="m-verzio">Game version</label>
+        <input id="m-verzio" name="verzio" type="text" maxlength="40" placeholder="e.g. 3.8.0" autocomplete="off" aria-describedby="s-verzio">
+        <p class="mezo__sugo" id="s-verzio">You can find it on the app info page: press and hold the game’s icon, then tap the info sign.</p>
+       </div>
+     </fieldset>
+
+     <div class="urlap__csapda" aria-hidden="true"><label>Website <input type="text" name="weboldal" tabindex="-1" autocomplete="off"></label></div>
+
+     <div class="urlap__nevtelen">
+      <p><strong>Anonymous.</strong> We only receive what you type or attach here. The form does not store your IP address. Please leave out names, email addresses and other personal details. Vercel, which hosts this page, handles technical data to run it. The <a href="/en/projects/never-island/privacy">Privacy Policy</a> covers this.</p>
+      <p>We can’t tell who wrote, so we can’t reply either. If you would like an answer, <a href="/en/contact">send us an email</a>.</p>
+     </div>
+     <p class="urlap__baj" id="baj" role="alert" hidden></p>
+     <button class="btn btn--primary" type="submit" id="kuldes">Send</button>
+    </form>
+
+    <div class="urlap__kesz" id="kesz" tabindex="-1" hidden>
+     <h2>Got it, thank you!</h2>
+     <p>Your report code: <strong id="kod"></strong></p>
+     <p class="mezo__sugo">Mention this code if you want to refer to it later.</p>
+     <button class="btn btn--ghost" type="button" id="ujabb">Send another one</button>
+    </div>
+   </div>
+  </section>
+ </main>
+
+ <footer class="footer" data-nosnippet>
+  <div class="container footer__inner">
+   <a href="/en" class="brand">
+    <img src="/assets/img/favicon-64.png?v=2" alt="" width="28" height="28" class="brand__icon">
+    <span class="brand__name">Cuppa<span>Shot</span></span>
+   </a>
+   <nav class="footer__nav" aria-label="Footer navigation">
+    <a href="/en">Home</a>
+    <a href="/en/services">Services</a>
+    <a href="/en/projects" aria-current="page">Projects</a>
+    <a href="/en/process">Process</a>
+    <a href="/en/contact">Contact</a>
+    <a href="/cuppamind-en">CuppaMind</a>
+   </nav>
+   <div class="footer__meta">
+    <p>Brewed with coffee and code in Miskolc.</p>
+    <p class="footer__copy">© <span id="year">2026</span> CuppaShot · Richárd Pék</p>
+   </div>
+  </div>
+ </footer>
+
+ <script src="/assets/js/main.js" defer></script>
+ <script src="/assets/js/visszajelzes.js" defer></script>
+</body>
+</html>

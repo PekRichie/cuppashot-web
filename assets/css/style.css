@@ -1216,3 +1216,67 @@ p { margin: 0 0 1em; }
 @media (max-width: 760px) {
   .nav__links a.lang-switch:not(.btn) { margin-top: 1rem; padding: .85rem 1.1rem; justify-content: center; border: 1px solid var(--line-strong); }
 }
+
+/* Visszajelző űrlap */
+.urlap-szakasz { padding: clamp(2.4rem, 5vw, 4rem) 0 clamp(4rem, 8vw, 6rem); }
+.urlap__bevezeto { font-size: 1.12rem; margin-bottom: 2rem; }
+.urlap { display: grid; gap: 2rem; }
+.urlap [hidden], .urlap[hidden], .urlap__kesz[hidden], .urlap__baj[hidden] { display: none; }
+.urlap fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.urlap legend { padding: 0; margin-bottom: .8rem; font: 600 1.15rem/1.3 var(--font-head); color: var(--crema); }
+.urlap__fajta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.urlap__resz { display: grid; gap: 1.6rem; }
+.valaszto { display: flex; gap: .8rem; padding: 1.1rem 1.2rem; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); cursor: pointer; transition: border-color .2s, background .2s; }
+.valaszto:hover { border-color: var(--gold); }
+.valaszto:has(input:checked) { border-color: var(--spark); background: var(--surface-2); }
+.valaszto:has(input:focus-visible), .pontok label:has(input:focus-visible) span, .urlap__kep-gomb:has(input:focus-visible) { outline: 2px solid var(--spark); outline-offset: 3px; }
+.valaszto input { flex: none; width: 1.2rem; height: 1.2rem; margin: .15rem 0 0; accent-color: var(--spark); }
+.valaszto strong { display: block; color: var(--crema); }
+.valaszto small { display: block; margin-top: .2rem; font-size: .92rem; color: var(--muted); }
+.mezo { min-width: 0; }
+.mezo > label:not(.btn), .mezo__cim { display: block; margin-bottom: .45rem; font-weight: 600; color: var(--crema); }
+.mezo__kell { font-weight: 400; font-size: .88rem; color: var(--spark); }
+.mezo__sugo { margin: 0 0 .6rem; font-size: .92rem; color: var(--muted); }
+.mezo input + .mezo__sugo { margin: .5rem 0 0; }
+.mezo textarea, .mezo select, .mezo input[type="text"] { width: 100%; min-height: 3rem; padding: .75rem .9rem; font: 400 1rem/1.5 var(--font-body); color: var(--text); background: var(--bg-3); border: 1px solid var(--line-strong); border-radius: var(--radius-sm); }
+.mezo textarea { display: block; resize: vertical; }
+.mezo select { color-scheme: dark; }
+.mezo ::placeholder { color: var(--muted); opacity: .75; }
+.mezo textarea:focus, .mezo select:focus, .mezo input[type="text"]:focus { outline: 2px solid var(--spark); outline-offset: 1px; }
+.mezo [aria-invalid="true"] { border-color: #e08a6d; }
+.urlap__sor { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: end; }
+.urlap__keszulek { display: grid; gap: 1.2rem; }
+.urlap__keszulek > .mezo__sugo { margin: -.6rem 0 0; }
+.pontok__sor { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.pontok label { position: relative; cursor: pointer; }
+.pontok input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.pontok label span { display: grid; place-items: center; width: 3rem; height: 3rem; border: 1px solid var(--line-strong); border-radius: 50%; background: var(--surface); font: 600 1.1rem/1 var(--font-head); transition: background .2s, color .2s; }
+.pontok label:hover span { border-color: var(--gold); }
+.pontok input:checked + span { background: var(--spark); color: #2a170c; border-color: var(--spark); }
+.pontok__veg { font-size: .92rem; color: var(--muted); }
+.urlap__kep-gomb { position: relative; min-height: 3rem; }
+.urlap__kep-gomb input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; font-size: 0; }
+.urlap__kepek { list-style: none; display: flex; flex-wrap: wrap; gap: .8rem; margin: 0; padding: 0; }
+.urlap__kepek li { position: relative; margin-top: 1rem; }
+.urlap__kepek img { height: 7.5rem; width: auto; border-radius: var(--radius-sm); border: 1px solid var(--line-strong); }
+.urlap__kepek button { position: absolute; top: -.6rem; right: -.6rem; width: 2.75rem; height: 2.75rem; border: 1px solid var(--line-strong); border-radius: 50%; background: var(--bg-3); color: var(--crema); font: 600 1.2rem/1 var(--font-body); cursor: pointer; }
+.urlap__csapda { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.urlap__nevtelen { padding: 1.1rem 1.3rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); font-size: .96rem; }
+.urlap__nevtelen p:last-child { margin: 0; }
+.urlap__nevtelen a { color: var(--spark); text-underline-offset: .2em; }
+.urlap__baj { margin: 0; padding: .9rem 1.1rem; border: 1px solid #e08a6d; border-radius: var(--radius-sm); color: var(--spark-hot); background: rgba(224, 138, 109, .12); }
+.urlap > .btn { justify-self: start; min-height: 3.2rem; padding-inline: 2.4rem; }
+.urlap .btn[disabled] { opacity: .6; cursor: wait; transform: none; }
+.urlap__kesz { padding: clamp(1.6rem, 4vw, 2.6rem); border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface-2); }
+.section .urlap__kesz h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 1rem; }
+.urlap__kesz strong { font: 500 1.2rem/1 var(--font-mono); color: var(--spark-hot); letter-spacing: .08em; }
+@media (max-width: 700px) {
+  .urlap__sor { grid-template-columns: minmax(0, 1fr); }
+  .urlap > .btn { justify-self: stretch; justify-content: center; }
+}
+@media (max-width: 520px) {
+  .urlap__fajta { grid-template-columns: minmax(0, 1fr); }
+  .pontok__sor { justify-content: space-between; gap: .3rem; }
+  .pontok__veg:first-child { order: 1; } .pontok__veg { flex: 1 1 40%; order: 2; }
+  .pontok__veg:last-child { text-align: right; }
+}
