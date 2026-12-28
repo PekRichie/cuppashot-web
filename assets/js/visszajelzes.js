@@ -12,6 +12,9 @@
   urlap.querySelectorAll('[name="fajta"]').forEach((r) => r.addEventListener("change", valt)); valt();
   urlap.elements.tortent.addEventListener("input", (e) => e.target.removeAttribute("aria-invalid"));
 
+  /* A játékból nyitva a verziószám a cím # utáni részében jön; ezt a böngésző nem küldi el a szervernek. */
+  const ver = /^#v=(\d+(?:\.\d+){1,3})$/.exec(location.hash); if (ver && !urlap.elements.verzio.value) urlap.elements.verzio.value = ver[1];
+
   /* A képet a böngésző újrarajzolja: kisebb lesz, és a helyadat meg a többi rejtett adat nem kerül bele. */
   const kicsinyit = async (f) => {
     const url = URL.createObjectURL(f);
