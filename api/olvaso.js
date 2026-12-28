@@ -1,16 +1,25 @@
 /* A beérkezett visszajelzések olvasója. Csak a *.vercel.app címen válaszol, amelyet a Vercel bejelentkezéshez köt
-   (Deployment Protection: minden, kivéve a saját domain). A cuppashot.hu alatt 404. A védelmet ne kapcsold ki! */
+   (Deployment Protection: minden, kivéve a saját domain). A cuppashot.hu alatt 404. A védelmet ne kapcsold ki!
+   Biztosítékul az olvasó bejelentkezés nélkül is lekéri saját magát: ha így is eljutna idáig, nem mutat semmit. */
 import { del, get, list } from "@vercel/blob";
 import { MEZOK, VALASZTAS } from "./_mezok.js";
 
 const FEJ = { "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex", "X-Content-Type-Options": "nosniff" }, NEV = /^\d{4}-\d\d-\d\dT\d\d-\d\d-\d\d_(hiba|velemeny)_[A-Z2-9]{6}$/, DB = 30;
 const szabad = (r) => /^[a-z0-9-]+\.vercel\.app$/.test(r.headers.get("host") ?? ""), nincs = () => new Response("404", { status: 404, headers: FEJ });
+let vedve = 0;
+async function zarva(r) {
+  if (Date.now() - vedve < 60_000) return true;
+  try { const v = await fetch(`https://${r.headers.get("host")}/api/olvaso?ellenor=1`, { redirect: "manual", cache: "no-store", signal: AbortSignal.timeout(6000) }); if (![301, 302, 303, 307, 308, 401, 403].includes(v.status)) return false; } catch { return false; }
+  vedve = Date.now(); return true;
+}
+const nyitva = () => new Response("Az olvasó le van zárva: a Vercel bejelentkezési védelme (Deployment Protection) nincs bekapcsolva ezen a címen.", { status: 503, headers: { ...FEJ, "Content-Type": "text/plain; charset=utf-8" } });
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 async function mind() { const ki = []; let cursor; do { const r = await list({ prefix: "uzenetek/", cursor, limit: 1000 }); ki.push(...r.blobs.map((b) => b.pathname.slice(9, -5)).filter((n) => NEV.test(n))); cursor = r.hasMore ? r.cursor : undefined; } while (cursor); return ki.sort().reverse(); }
 async function egy(nev) { const r = await get(`uzenetek/${nev}.json`, { access: "private" }); return r?.statusCode === 200 ? { nev, ...(await new Response(r.stream).json()) } : null; }
 
 export async function GET(request) {
   if (!szabad(request)) return nincs(); const q = new URL(request.url, "https://x").searchParams, kep = q.get("kep");
+  if (q.has("ellenor")) return new Response(null, { status: 204, headers: FEJ }); if (!(await zarva(request))) return nyitva();
   if (kep) { const m = /^(.+)_[1-3]$/.exec(kep); if (!m || !NEV.test(m[1])) return nincs(); const r = await get(`kepek/${kep}.jpg`, { access: "private" }); return r?.statusCode === 200 ? new Response(r.stream, { headers: { ...FEJ, "Content-Type": "image/jpeg" } }) : nincs(); }
   const fajta = ["hiba", "velemeny"].includes(q.get("fajta")) ? q.get("fajta") : "", nevek = (await mind()).filter((n) => !fajta || n.includes(`_${fajta}_`)), oldal = Math.max(1, Math.floor(Number(q.get("oldal"))) || 1), lapok = Math.max(1, Math.ceil(nevek.length / DB));
   const l = (await Promise.all(nevek.slice((oldal - 1) * DB, oldal * DB).map(egy))).filter(Boolean);
@@ -30,7 +39,7 @@ article{background:#21150f;border:1px solid #4b3a2e;border-left:4px solid #8fd18
 
 export async function POST(request) {
   if (!szabad(request)) return nincs(); let honnan = ""; try { honnan = new URL(request.headers.get("origin") ?? "").host; } catch { /* üres marad */ }
-  if (honnan !== request.headers.get("host")) return nincs(); const nev = String((await request.formData()).get("nev") ?? ""); if (!NEV.test(nev)) return nincs();
+  if (honnan !== request.headers.get("host")) return nincs(); if (!(await zarva(request))) return nyitva(); const nev = String((await request.formData()).get("nev") ?? ""); if (!NEV.test(nev)) return nincs();
   await del([`uzenetek/${nev}.json`, ...[1, 2, 3].map((i) => `kepek/${nev}_${i}.jpg`)]);
   return new Response(null, { status: 303, headers: { ...FEJ, Location: "/api/olvaso" } });
 }
