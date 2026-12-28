@@ -1,16 +1,16 @@
-/* A beérkezett visszajelzések olvasója. Csak a *.vercel.app címen válaszol, amelyet a Vercel bejelentkezéshez köt
-   (Deployment Protection: minden, kivéve a saját domain). A cuppashot.hu alatt 404. A védelmet ne kapcsold ki!
+/* A beérkezett visszajelzések olvasója. Csak a cuppashot-…-projects.vercel.app címeken válaszol, amelyeket a Vercel bejelentkezéshez köt
+   (Deployment Protection). A cuppashot.hu és a cuppashot.vercel.app alatt 404, ezek nyilvánosak. A védelmet ne kapcsold ki!
    Biztosítékul az olvasó bejelentkezés nélkül is lekéri saját magát: ha így is eljutna idáig, nem mutat semmit. */
 import { del, get, list } from "@vercel/blob";
 import { MEZOK, VALASZTAS } from "./_mezok.js";
 
 const FEJ = { "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex", "X-Content-Type-Options": "nosniff" }, NEV = /^\d{4}-\d\d-\d\dT\d\d-\d\d-\d\d_(hiba|velemeny)_[A-Z2-9]{6}$/, DB = 30;
-const szabad = (r) => /^[a-z0-9-]+\.vercel\.app$/.test(r.headers.get("host") ?? ""), nincs = () => new Response("404", { status: 404, headers: FEJ });
-let vedve = 0;
+const szabad = (r) => /^cuppashot-[a-z0-9-]+-projects\.vercel\.app$/.test(r.headers.get("host") ?? ""), nincs = () => new Response("404", { status: 404, headers: FEJ });
+const vedve = new Map();
 async function zarva(r) {
-  if (Date.now() - vedve < 60_000) return true;
-  try { const v = await fetch(`https://${r.headers.get("host")}/api/olvaso?ellenor=1`, { redirect: "manual", cache: "no-store", signal: AbortSignal.timeout(6000) }); if (![301, 302, 303, 307, 308, 401, 403].includes(v.status)) return false; } catch { return false; }
-  vedve = Date.now(); return true;
+  const cim = r.headers.get("host"); if (Date.now() - (vedve.get(cim) ?? 0) < 60_000) return true;
+  try { const v = await fetch(`https://${cim}/api/olvaso?ellenor=1`, { redirect: "manual", cache: "no-store", signal: AbortSignal.timeout(6000) }); if (v.status !== 401 && v.status !== 403 && !(v.status >= 300 && v.status < 400 && (v.headers.get("location") ?? "").startsWith("https://vercel.com/"))) return false; } catch { return false; }
+  vedve.set(cim, Date.now()); return true;
 }
 const nyitva = () => new Response("Az olvasó le van zárva: a Vercel bejelentkezési védelme (Deployment Protection) nincs bekapcsolva ezen a címen.", { status: 503, headers: { ...FEJ, "Content-Type": "text/plain; charset=utf-8" } });
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);

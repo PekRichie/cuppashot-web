@@ -29,4 +29,4 @@ Elég megnyitni az `index.html`-t böngészőben.
 
 - Oldalak: `/projektek/never-island/visszajelzes` és `/en/projects/never-island/feedback` (nem indexeltek, nincsenek a sitemapben).
 - Fogadó: `api/visszajelzes.js`. Zárt (private) Vercel Blob tárolóba ment, IP-címet és böngészőadatot nem. A mezők egy helyen vannak: `api/_mezok.js`.
-- Olvasó: `api/olvaso.js`, csak a projekt `*.vercel.app` címén válaszol, amelyet a Vercel Deployment Protection bejelentkezéshez köt. **Ezt a védelmet ne kapcsold ki**, az olvasó enélkül nem mutat semmit (megnyitáskor bejelentkezés nélkül is lekéri saját magát).
+- Olvasó: `api/olvaso.js`, a `cuppashot-pekrichies-projects.vercel.app/api/olvaso` címen nyílik (a rövid `cuppashot.vercel.app` nyilvános, ott 404). A címet a Vercel Deployment Protection köti bejelentkezéshez. **Ezt a védelmet ne kapcsold ki**, az olvasó enélkül nem mutat semmit (megnyitáskor bejelentkezés nélkül is lekéri saját magát).
